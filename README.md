@@ -93,3 +93,7 @@ project_id = 6124
 - Searching CurseForge by name is blocked for scripts (HTTP 403), so new addons are
   added by URL or project ID.
 - Addons that are not on CurseForge stay "not linked" and are only listed.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
